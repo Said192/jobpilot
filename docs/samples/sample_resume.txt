@@ -1,0 +1,19 @@
+Jane Doe
+jane.doe@example.com | +1 555 010 2030
+
+Summary
+Backend developer focused on Python APIs, data tooling, and shipping small products end to end.
+
+Skills
+Python, FastAPI, SQL, PostgreSQL, Docker, Git, Pandas, pytest, REST
+
+Experience
+Backend Intern at Acme Corp — designed and built REST APIs with FastAPI and PostgreSQL, added CI with GitHub Actions
+Data Assistant at Beta Labs — cleaned and analyzed datasets with Pandas, automated weekly reports
+
+Projects
+JobPilot — AI job search agent (FastAPI + Streamlit + LangGraph)
+Expense tracker CLI — SQLite-backed personal finance tool with full test coverage
+
+Education
+BSc Computer Science, Example University, 2025
